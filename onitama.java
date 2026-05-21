@@ -1,6 +1,7 @@
 import java.util.*;
 
 public class onitama {
+    // board size for the game
     static final int SIZE = 5;
     static char[][] board = new char[SIZE][SIZE];
     static boolean playeroneturn = true;
