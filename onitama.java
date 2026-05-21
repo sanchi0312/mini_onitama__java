@@ -6,6 +6,7 @@ public class onitama {
     static char[][] board = new char[SIZE][SIZE];
     static boolean playeroneturn = true;
     static String player1captured = "", player2captured = "";
+    // pattern cards and their moves
     static String[] cards = {
             "monkey", "mantis", "horse", "ox",
             "boar", "eel", "crane", "cobra"
